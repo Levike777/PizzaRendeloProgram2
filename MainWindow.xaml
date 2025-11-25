@@ -44,6 +44,15 @@
 			</WrapPanel>
 		</StackPanel>
 
+		<!-- Átvétel RadioButton-ok -->
+		<StackPanel Grid.Row="3" Margin="0,0,0,10">
+			<TextBlock Text="Hogyan szeretnéd átvenni?" FontWeight="Bold"/>
+			<StackPanel Orientation="Horizontal">
+				<RadioButton x:Name="HazhozRadioButton" Content="Házhozszállítás" GroupName="Atvetel" Margin="0,0,10,0"/>
+				<RadioButton x:Name="SzemelyesenRadioButton" Content="Személyes átvétel" GroupName="Atvetel"/>
+			</StackPanel>
+		</StackPanel>
+
 		
 	</Grid>
 </Window>

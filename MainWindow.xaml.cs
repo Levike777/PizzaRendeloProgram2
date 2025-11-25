@@ -32,6 +32,11 @@ namespace PizzaOrderApp
 
 			string felteSzoveg = felte.Count > 0 ? string.Join(", ", felte) : "Nincs feltét";
 
+			// Átvétel mód kiválasztása
+			string atvetel = HazhozRadioButton.IsChecked == true ? "Házhozszállítás" :
+							 SzemelyesenRadioButton.IsChecked == true ? "Személyes átvétel" :
+							 "Nincs kiválasztva";
+
 		}
 	}
 }
