@@ -32,6 +32,18 @@
 			</ComboBox>
 		</StackPanel>
 
+		<!-- Feltétek CheckBox-ok -->
+		<StackPanel Grid.Row="2" Margin="0,0,0,10">
+			<TextBlock Text="Válaszd ki a feltéteket:" FontWeight="Bold"/>
+			<WrapPanel>
+				<CheckBox x:Name="SajtCheckBox" Content="Sajt" Margin="0,0,10,0"/>
+				<CheckBox x:Name="SonkaCheckBox" Content="Sonka" Margin="0,0,10,0"/>
+				<CheckBox x:Name="GombaCheckBox" Content="Gomba" Margin="0,0,10,0"/>
+				<CheckBox x:Name="OlivaCheckBox" Content="Olívabogyó" Margin="0,0,10,0"/>
+				<CheckBox x:Name="KukoricaCheckBox" Content="Kukorica"/>
+			</WrapPanel>
+		</StackPanel>
+
 		
 	</Grid>
 </Window>

@@ -19,7 +19,19 @@ namespace PizzaOrderApp
 			// Pizza méret kiválasztása
 			string meret = (MeretComboBox.SelectedItem as ComboBoxItem)?.Content.ToString() ?? "Nincs kiválasztva";
 
-			
+			// Feltétek kiválasztása
+			var felte = new[] {
+				SajtCheckBox,
+				SonkaCheckBox,
+				GombaCheckBox,
+				OlivaCheckBox,
+				KukoricaCheckBox
+			}.Where(cb => cb.IsChecked == true)
+			 .Select(cb => cb.Content.ToString())
+			 .ToList();
+
+			string felteSzoveg = felte.Count > 0 ? string.Join(", ", felte) : "Nincs feltét";
+
 		}
 	}
 }
