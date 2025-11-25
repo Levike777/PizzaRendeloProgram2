@@ -37,6 +37,12 @@ namespace PizzaOrderApp
 							 SzemelyesenRadioButton.IsChecked == true ? "Személyes átvétel" :
 							 "Nincs kiválasztva";
 
+			// Összegzés
+			OsszegzesTextBlock.Text = $"Rendelés összefoglaló:\n" +
+									  $"- Tészta: {teszta}\n" +
+									  $"- Méret: {meret}\n" +
+									  $"- Feltétek: {felteSzoveg}\n" +
+									  $"- Átvétel: {atvetel}";
 		}
 	}
 }
