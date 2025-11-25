@@ -16,6 +16,9 @@ namespace PizzaOrderApp
 			// Tészta alap kiválasztása
 			string teszta = (TesztaListBox.SelectedItem as ListBoxItem)?.Content.ToString() ?? "Nincs kiválasztva";
 
+			// Pizza méret kiválasztása
+			string meret = (MeretComboBox.SelectedItem as ComboBoxItem)?.Content.ToString() ?? "Nincs kiválasztva";
+
 			
 		}
 	}

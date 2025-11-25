@@ -22,5 +22,16 @@
 			</ListBox>
 		</StackPanel>
 
+		<!-- Pizza méret ComboBox -->
+		<StackPanel Grid.Row="1" Margin="0,0,0,10">
+			<TextBlock Text="Válaszd ki a pizza méretét:" FontWeight="Bold"/>
+			<ComboBox x:Name="MeretComboBox" Width="120">
+				<ComboBoxItem>Kicsi</ComboBoxItem>
+				<ComboBoxItem>Közepes</ComboBoxItem>
+				<ComboBoxItem>Nagy</ComboBoxItem>
+			</ComboBox>
+		</StackPanel>
+
+		
 	</Grid>
 </Window>
