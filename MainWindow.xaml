@@ -1,0 +1,26 @@
+﻿<Window x:Class="PizzaOrderApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Pizzarendelő" Height="450" Width="400">
+	<Grid Margin="10">
+		<Grid.RowDefinitions>
+			<RowDefinition Height="Auto"/>
+			<RowDefinition Height="Auto"/>
+			<RowDefinition Height="Auto"/>
+			<RowDefinition Height="Auto"/>
+			<RowDefinition Height="*"/>
+			<RowDefinition Height="Auto"/>
+		</Grid.RowDefinitions>
+
+		<!-- Tészta alap ListBox -->
+		<StackPanel Grid.Row="0" Margin="0,0,0,10">
+			<TextBlock Text="Válaszd ki a tészta alapot:" FontWeight="Bold"/>
+			<ListBox x:Name="TesztaListBox" Height="70">
+				<ListBoxItem>Vékony</ListBoxItem>
+				<ListBoxItem>Normál</ListBoxItem>
+				<ListBoxItem>Extra vastag</ListBoxItem>
+			</ListBox>
+		</StackPanel>
+
+	</Grid>
+</Window>
